@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    background-color:#081b31;
+    cursor: pointer;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 5rem;
+    margin-top: 3rem;
+}
+
+.tRounds {
+    font-size: 1.2rem;
+    color: darkmagenta;
+}
+
+.tRounds:hover {
+    font-size: 2rem;
+    color: darkred;
+}
+
+#msg {
+    margin-top: 5rem;
+    background-color: #081b31;
+    color: #fff;
+    font-size: 2rem;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.desigen {
+    height: 200px;
+    width: 200px;
+    background-color: #081b31;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 1.5rem;
+}
+
+.positionLeft {
+    margin-right: 120px;
+}
+
+#yourDesigen, 
+#compDesigen {
+    font-size: 5rem;
+    background-color: black;
+    height: 60%;
+    line-height: 120px;
+    width: 60%;
+    border: borderbox;
+    border: 3px solid rgb(153, 50, 204);
+    border-radius: 50%;
+}
+
+.positionRight {
+    margin-left: 120px;
+}
