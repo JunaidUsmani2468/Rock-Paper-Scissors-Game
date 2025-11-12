@@ -37,6 +37,12 @@ Here's a look at the game in action:
 - Implementing game logic with conditional statements.
 - Generating random choices for the computer's move using `Math.random()`.
 
+## 🏃 How to Run Locally
+
+1.  Clone this repository to your local machine.
+2.  Navigate to the project directory.
+3.  Open the `index.html` file in your web browser.
+
 ## Acknowledgements
 
 - A big thanks to **Shradha Khapra (Apna College)** for the guidance and inspiration behind this project.
