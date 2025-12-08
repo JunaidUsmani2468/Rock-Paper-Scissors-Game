@@ -4,6 +4,12 @@ A clean and simple web-based Rock Paper Scissors game built with HTML, CSS, and 
 
 This project was built following the guidance of Shradha Khapra (Apna College).
 
+## 🚀 Live Demo:
+
+**Click here to challenge the computer and test your luck 👉 [Play Rock Paper Scissors](https://junaidusmani2468.github.io/Rock-Paper-Scissors-Game/)**
+
+> ⚠️ **Mobile Users Beware:** This game is currently optimized for **Desktop/PC screens**. If you try to play on your phone, the layout might get a little squeezed. Please use a Laptop or PC for the best experience! 💻
+
 ## 📸 Screenshots
 
 Here's a look at the game in action:
