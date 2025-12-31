@@ -14,11 +14,9 @@ This project was built following the guidance of Shradha Khapra (Apna College).
 
 Here's a look at the game in action:
 
-**Win/Loss State:**
-![Game screenshot showing a win state](images/Rock-Paper-Scissors-2SS.png)
-
-**Draw State:**
-![Game screenshot showing a draw state](images/Rock-Paper-Scissors-SS.png)
+| **Win/Loss State:** | **Draw State:** |
+| :---: | :---: |
+| ![Game screenshot showing a win state](images/Rock-Paper-Scissors-2SS.png) | ![Game screenshot showing a draw state](images/Rock-Paper-Scissors-SS.png) |
 
 ## ✨ Features
 
